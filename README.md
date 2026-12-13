@@ -1,53 +1,96 @@
 # Hi, I'm Margaret 👋
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:6C3BCE,100:00C2FF&height=200&section=header&text=Welcome%20to%20my%20GitHub&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
-</p>
+### Frontend Developer | React Enthusiast | Lifelong Learner 🚀
 
-<p align="center">
-  <a href="https://github.com/6638maggie-gitau">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:6638maggie@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-6C3BCE?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+I'm a passionate frontend developer and aspiring full-stack engineer who enjoys creating clean, responsive, and user-friendly web applications. I enjoy turning ideas into interactive digital experiences while continuously expanding my knowledge through hands-on projects and real-world problem-solving.
 
-## About Me
+## 🚀 Tech Stack
 
-I'm a second-year Computer Science student passionate about software development, problem-solving, and technology.
+- React
+- JavaScript
+- Tailwind CSS
+- HTML
+- CSS
+- Git & GitHub
+- Vite
 
-- Building projects and improving my programming skills.
-- Interested in frontend and backend development.
-- Exploring databases, DevOps, and cybersecurity.
-- Enjoy collaborating on projects and learning new technologies.
-- A writer and reader beyond the world of code.
+## 📂 Featured Projects
 
-## Tech Stack
+### 🎵 Mood Music Player
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,java,python,mysql,postgres,git,github,vite&perline=6" />
-</p>
+A React-based music application that helps users discover and enjoy music based on different moods, providing an engaging and personalized listening experience.
 
-## GitHub Statistics
+### 🎬 Movie App
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=6638maggie-gitau&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=9D7BFF&icon_color=00C2FF&text_color=FFFFFF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=6638maggie-gitau&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=9D7BFF&text_color=FFFFFF" />
-</p>
+A movie discovery application built with React and API integration, allowing users to browse, search, and explore detailed movie information.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=6638maggie-gitau&theme=tokyonight&hide_border=true&background=0B1020&ring=9D7BFF&fire=00C2FF&currStreakLabel=FFFFFF" />
-</p>
+### 🏥 Hospital Booking System
 
+A healthcare appointment management application designed to streamline the booking process between patients and doctors.
 
-## Let's Connect
+**Key Features:**
 
-I'm always happy to connect with fellow developers, learners, and tech enthusiasts.
+- Browse available doctors
+- Book appointments online
+- Manage appointments efficiently
+- Responsive and user-friendly interface
+- State management using React Context API
 
-- GitHub: [6638maggie-gitau](https://github.com/6638maggie-gitau)
-- Email: 6638maggie@gmail.com
+## 🌱 Currently Learning
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:6C3BCE,100:00C2FF&height=100&section=footer" width="100%" />
-</p>
+- Advanced React patterns and state management
+- API integration and data handling
+- UI/UX design principles
+- Backend development fundamentals
+- Python and DevOps
+- Writing scalable and maintainable code
+
+## 🔥 Current Focus
+
+- Building practical React applications
+- Improving frontend architecture and code quality
+- Strengthening problem-solving skills
+- Expanding into full-stack development
+
+## 💡 What I Enjoy Building
+
+- Interactive web applications
+- Responsive user interfaces
+- Productivity and utility tools
+- Real-world problem-solving solutions
+- Accessible and user-friendly experiences
+
+## 🎯 Career Goals
+
+- Become a skilled full-stack developer
+- Contribute to open-source projects
+- Collaborate with developers worldwide
+- Build impactful applications that solve real-world challenges
+- Continuously learn and grow as a software developer
+
+## ✨ Beyond Coding
+
+When I'm not coding, I'm exploring new technologies, learning new development skills, and working on personal projects that help me grow both creatively and professionally.
+
+## 📫 Let's Connect
+
+- 📧 Email: [6638maggie@gmail.com](mailto:6638maggie@gmail.com)
+- 💻 GitHub: https://github.com/6638maggie-gitau
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=6638maggie-gitau&show_icons=true&theme=tokyonight)
+
+## 💻 Top Languages
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=6638maggie-gitau&layout=compact&theme=tokyonight)
+
+## 🔥 GitHub Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=6638maggie-gitau&theme=tokyonight)](https://git.io/streak-stats)
+
+---
+
+⭐ Thanks for stopping by! I hope you find something that inspires you. Feel free to explore my repositories!
