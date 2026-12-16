@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CFF,50:C084FC,100:38BDF8&height=200&section=header&text=Hey,%20I'm%20Maggie&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Hey, I'm Maggie"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=200&section=header&text=Hey,%20I'm%20Margaret&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Hey, I'm Margaret"/>
 
-<h3>💜 Software Developer 💜</h3>
+<h3>Software Developer</h3>
 
 <p>Building practical things, exploring ideas, and turning code into useful experiences.</p>
 
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2CFF,100:38BDF8&height=3" width="50%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=3" width="50%" alt=""/>
 
 <h2>✨ Developer Ecosystem ✨</h2>
 
@@ -24,17 +24,17 @@
 
 <h2>📊 GitHub Analytics 📊</h2>
 
-<img width="42%" src="https://github-stats-extended.vercel.app/api?username=6638maggie-gitau&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=default" alt="GitHub stats"/>
-<img width="33%" src="https://github-stats-extended.vercel.app/api/top-langs?username=6638maggie-gitau&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<img width="42%" src="https://github-stats-extended.vercel.app/api?username=6638maggie-gitau&show_icons=true&hide_border=true&rank_icon=default&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&ring_color=FFFFFF" alt="GitHub stats"/>
+<img width="33%" src="https://github-stats-extended.vercel.app/api/top-langs?username=6638maggie-gitau&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF" alt="Top languages"/>
 
 <br/>
 
-<img width="50%" src="https://streak-stats.demolab.com?user=6638maggie-gitau&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img width="50%" src="https://streak-stats.demolab.com?user=6638maggie-gitau&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=BBBBBB" alt="GitHub streak"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:C084FC,100:7B2CFF&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer" width="100%" alt=""/>
 
-<sub>© Maggie Gitau</sub>
+<sub>© Margaret Gitau</sub>
 
 </div>
