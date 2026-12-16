@@ -1,52 +1,40 @@
-
 <div align="center">
 
-# Hey, I'm Maggie.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CFF,50:C084FC,100:38BDF8&height=200&section=header&text=Hey,%20I'm%20Maggie&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Hey, I'm Maggie"/>
 
-**Software Developer**
+<h3>💜 Software Developer 💜</h3>
 
-Building practical things, exploring ideas, and turning code into useful experiences.
+<p>Building practical things, exploring ideas, and turning code into useful experiences.</p>
 
-<br/>
-
-<a href="https://github.com/6638maggie-gitau">
-  <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/margaret-gitau-918882390">
-  <img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-</a>
-<a href="mailto:6638maggie@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-0D0D0D?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
-</a>
+<a href="https://github.com/6638maggie-gitau"><img src="https://skillicons.dev/icons?i=github&theme=light" width="55" alt="GitHub"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/margaret-gitau-918882390"><img src="https://skillicons.dev/icons?i=linkedin" width="55" alt="LinkedIn"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:6638maggie@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=light" width="55" alt="Gmail"/></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7B2CFF&height=2" width="65%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2CFF,100:38BDF8&height=3" width="50%" alt=""/>
 
-</div>
+<h2>✨ Developer Ecosystem ✨</h2>
 
-## Developer Ecosystem
+<img src="https://skillicons.dev/icons?i=python,java,js,react,html,css,tailwind,spring,postgres,git,github,linux,vscode&theme=light&perline=7" width="55%" alt="Developer tools"/>
 
-<div align="center">
-  <img width="80%" src="https://skillicons.dev/icons?i=python,java,js,react,html,css,tailwind,spring,postgres,git,github,linux,vscode&theme=dark" />
-</div>
+<br/><br/>
 
-## GitHub Analytics
+<h2>📊 GitHub Analytics 📊</h2>
 
-<div align="center">
-
-<img width="43%" src="https://github-readme-stats.vercel.app/api?username=6638maggie-gitau&show_icons=true&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" />
-
-<img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=6638maggie-gitau&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=C9D1D9" />
+<img width="42%" src="https://github-stats-extended.vercel.app/api?username=6638maggie-gitau&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=default" alt="GitHub stats"/>
+<img width="33%" src="https://github-stats-extended.vercel.app/api/top-langs?username=6638maggie-gitau&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
 <br/>
 
-<img width="62%" src="https://streak-stats.demolab.com?user=6638maggie-gitau&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=888888" />
+<img width="50%" src="https://streak-stats.demolab.com?user=6638maggie-gitau&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-</div>
+<br/><br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:C084FC,100:7B2CFF&height=100&section=footer" width="100%" alt=""/>
 
-<div align="center">
-  <sub>© Maggie Gitau</sub>
+<sub>© Maggie Gitau</sub>
+
 </div>
