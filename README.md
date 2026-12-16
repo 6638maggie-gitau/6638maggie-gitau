@@ -1,10 +1,12 @@
-\<!-- HERO -->
+\<!-- ================= HERO ================= -->
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:3C096C,100:7B2CBF&height=220&section=header&text=MAGGIE%20GITAU&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=Turning%20ideas%20into%20code.&descAlignY=62&descSize=17&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:10002B,50:3C096C,100:7B2CBF\&height=220\&section=header\&text=MAGGIE%20GITAU\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=40\&desc=Turning%20ideas%20into%20code.\&descAlignY=62\&descSize=17\&animation=fadeIn)" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=venom&height=260&color=0:000000,45:171717,100:4C1D95&text=MAGGIE%20GITAU&fontColor=FFFFFF&fontSize=55&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20BUILDER%20%7C%20CREATOR&descSize=13&descColor=C4B5FD&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=260\&color=0:000000,45:171717,100:4C1D95\&text=MAGGIE%20GITAU\&fontColor=FFFFFF\&fontSize=55\&fontAlignY=45\&desc=SOFTWARE%20DEVELOPER%20%7C%20BUILDER%20%7C%20CREATOR\&descSize=13\&descColor=C4B5FD\&animation=fadeIn)" width="100%" />
 
-### `Software Developer`  ·  `Builder`  ·  `Forever Learning`
+\<br/>
+
+**I turn curiosity into code and ideas into applications.**
 
 \<br/>
 
@@ -15,90 +17,86 @@
 
 ---
 
-## `whoami`
+## ABOUT ME
 
-```python
-class Maggie:
-    def __init__(self):
-        self.role = "Software Developer"
-        self.interests = [
-            "Web Development",
-            "Backend Engineering",
-            "Software Design"
-        ]
-        self.currently = "Building and improving"
-        self.mindset = "Learn. Build. Break. Fix. Repeat."
+I'm Maggie, a software developer who enjoys building things, solving problems and exploring what's possible with technology.
 
-    def introduce(self):
-        return "Always curious about what I can create next."
+I love the process of taking an idea, understanding the problem behind it and turning it into something functional.
 
-me = Maggie()
-print(me.introduce())
-```
+My journey involves continuous learning, experimenting with different technologies and challenging myself through real projects.
 
-I enjoy figuring out how things work, transforming ideas into applications and learning through the process of building.
-
-For me, every project is an opportunity to understand something new, solve a problem and become a better developer.
+**What drives me:** Curiosity, creativity and the satisfaction of making something work.
 
 ---
 
-## `01` — What I work with
+## TECH STACK
 
 \<div align="center">
 
-### LANGUAGES
+**LANGUAGES**
 
-\<img src="[https://skillicons.dev/icons?i=python,java,javascript](https://skillicons.dev/icons?i=python,java,javascript)" />
+\<img src="[https://skillicons.dev/icons?i=python,java,javascript&theme=dark](https://skillicons.dev/icons?i=python,java,javascript\&theme=dark)" />
 
-### FRONTEND
+\<br/>\<br/>
 
-\<img src="[https://skillicons.dev/icons?i=react,html,css,tailwind](https://skillicons.dev/icons?i=react,html,css,tailwind)" />
+**DEVELOPMENT**
 
-### BACKEND & DATABASE
+\<img src="[https://skillicons.dev/icons?i=react,html,css,tailwind,spring,postgres&theme=dark](https://skillicons.dev/icons?i=react,html,css,tailwind,spring,postgres\&theme=dark)" />
 
-\<img src="[https://skillicons.dev/icons?i=spring,postgres](https://skillicons.dev/icons?i=spring,postgres)" />
+\<br/>\<br/>
 
-### TOOLS & ENVIRONMENT
+**TOOLS**
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux\&theme=dark)" />
 
 \</div>
 
 ---
 
-## `02` — Things I've built
+## SELECTED PROJECTS
 
 \<table>
 \<tr>
-\<td width="50%">
+\<td width="50%" valign="top">
 
-### Legal Case Management System
+### 01. Legal Case Management System
 
-A full-stack platform for managing legal clients, cases and workflows.
+A full-stack application designed to manage legal clients, cases and everyday workflows.
+
+**Built with**
 
 `Java` `Spring Boot` `React` `PostgreSQL`
 
-\</td> \<td width="50%">
+\</td> \<td width="50%" valign="top">
 
-### Hostel Management System
+### 02. Hostel Management System
 
-A web application designed to simplify hostel management.
+A web application focused on simplifying hostel operations and management.
+
+**Built with**
 
 `React` `JavaScript`
 
-\</td> \</tr> \<tr> \<td width="50%">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-### CSV Student Analyzer
+### 03. CSV Student Analyzer
 
-A Python application for analysing student records and academic performance.
+A Python project that processes student records and analyses academic performance.
+
+**Built with**
 
 `Python` `CSV`
 
-\</td> \<td width="50%">
+\</td> \<td width="50%" valign="top">
 
-### MoodBeat
+### 04. MoodBeat
 
-A music player built to explore interactive frontend experiences.
+A music player project exploring interactive interfaces and frontend development.
+
+**Built with**
 
 `JavaScript` `HTML` `CSS`
 
@@ -114,43 +112,39 @@ A music player built to explore interactive frontend experiences.
 
 ---
 
-## `03` — GitHub in numbers
+## GITHUB STATISTICS
 
 \<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=6638maggie-gitau&show_icons=true&hide_border=true&bg_color=10002B&title_color=E0AAFF&icon_color=C77DFF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=6638maggie-gitau\&show_icons=true\&hide_border=true\&bg_color=10002B\&title_color=E0AAFF\&icon_color=C77DFF\&text_color=FFFFFF)" />
+\<img src="[https://github-readme-stats.vercel.app/api?username=6638maggie-gitau&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E5E5&ring_color=8B5CF6](https://github-readme-stats.vercel.app/api?username=6638maggie-gitau\&show_icons=true\&hide_border=true\&bg_color=0D0D0D\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=E5E5E5\&ring_color=8B5CF6)" width="49%" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=6638maggie-gitau&layout=compact&hide_border=true&bg_color=10002B&title_color=E0AAFF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=6638maggie-gitau\&layout=compact\&hide_border=true\&bg_color=10002B\&title_color=E0AAFF\&text_color=FFFFFF)" />
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=6638maggie-gitau&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=A78BFA&text_color=E5E5E5](https://github-readme-stats.vercel.app/api/top-langs/?username=6638maggie-gitau\&layout=compact\&hide_border=true\&bg_color=0D0D0D\&title_color=A78BFA\&text_color=E5E5E5)" width="49%" />
 
-\<br/>
+\<br/>\<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=6638maggie-gitau&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=6638maggie-gitau\&theme=midnight-purple\&hide_border=true)" width="80%" />
+\<img src="[https://streak-stats.demolab.com?user=6638maggie-gitau&theme=dark&hide_border=true&background=0D0D0D&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=6638maggie-gitau\&theme=dark\&hide_border=true\&background=0D0D0D\&ring=A78BFA\&fire=8B5CF6\&currStreakLabel=A78BFA)" width="75%" />
 
 \</div>
 
 ---
 
-## `04` — A little more about me
+## BEYOND THE CODE
 
-- I enjoy building things from scratch.
-- I like understanding the logic behind the code, not just making it work.
-- I believe consistency matters more than perfection.
-- I'm always looking for the next thing to learn and build.
+- I enjoy learning by building real projects.
+- I like exploring how applications work behind the scenes.
+- I value consistency, creativity and continuous improvement.
+- I'm always looking for new challenges and opportunities to grow.
 
-\<br/>
+---
 
 \<div align="center">
 
-### CURRENT STATUS
+### KEEP BUILDING. KEEP EVOLVING.
 
-\<img src="[https://img.shields.io/badge/STATUS-Always%20Building-7B2CBF?style=flat-square](https://img.shields.io/badge/STATUS-Always%20Building-7B2CBF?style=flat-square)" /> \<img src="[https://img.shields.io/badge/MINDSET-Growth%20Mode-E0AAFF?style=flat-square](https://img.shields.io/badge/MINDSET-Growth%20Mode-E0AAFF?style=flat-square)" />
+*Every project starts with an idea. Every line of code brings it closer to reality.*
 
-\<br/>\<br/>
+\<br/>
 
-**Thanks for stopping by!**
-
-*Somewhere between an idea and a working application, there's always something worth building.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7B2CBF,50:3C096C,100:10002B&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7B2CBF,50:3C096C,100:10002B\&height=110\&section=footer)" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171717,100:4C1D95&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:171717,100:4C1D95\&height=120\&section=footer)" width="100%" />
 
 \</div>
