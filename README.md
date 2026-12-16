@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CFF,50:C084FC,100:38BDF8&height=220&section=header&text=Hey,%20I'm%20Margaret&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Welcome%20to%20my%20corner%20of%20GitHub&descSize=18&descAlignY=57&animation=twinkling" width="100%" alt="Hey, I'm Margaret"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CFF,50:C084FC,100:38BDF8&height=220&section=header&text=Hey,%20I'm%20Margaret&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Developer&descSize=20&descAlignY=57&animation=twinkling" width="100%" alt="Hey, I'm Margaret"/>
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="90" alt="Waving hand"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Developing+practical+software+solutions;Writing+clean+and+maintainable+code;Focused+on+user-centred+experiences;Committed+to+continuous+learning" alt="What I do"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Hello+there!;I'm+a+Software+Developer;I+build+practical+things;I+turn+code+into+useful+experiences" alt="Software Developer"/>
-
-<p>Building practical things, exploring ideas, and turning code into useful experiences.</p>
+<p>I design and build practical software that delivers useful, reliable user experiences.</p>
 
 <a href="https://github.com/6638maggie-gitau"><img src="https://skillicons.dev/icons?i=github&theme=light" width="55" alt="GitHub"/></a>
 &nbsp;&nbsp;&nbsp;
