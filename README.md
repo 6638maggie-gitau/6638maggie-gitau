@@ -17,21 +17,23 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2CFF,100:38BDF8&height=3" width="50%" alt=""/>
 
-<h2>✨ Developer Ecosystem ✨</h2>
+<h2>Developer Ecosystem</h2>
 
 <img src="https://skillicons.dev/icons?i=python,java,js,react,html,css,tailwind,spring,postgres,git,github,linux,vscode&theme=light&perline=7" width="55%" alt="Developer tools"/>
 
 <br/><br/>
 
-<h2>📊 GitHub Analytics 📊</h2>
+<h2>GitHub Analytics</h2>
 
-<img width="42%" src="https://github-stats-extended.vercel.app/api?username=6638maggie-gitau&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=default&include_all_commits=true&show=issues_authored,prs_authored" alt="GitHub stats"/>
+<img width="42%" src="https://github-stats-extended.vercel.app/api?username=6638maggie-gitau&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=default" alt="GitHub stats"/>
 
 <img width="33%" src="https://github-stats-extended.vercel.app/api/top-langs?username=6638maggie-gitau&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
-<br/>
+<br/><br/>
 
-<img width="50%" src="https://streak-stats.demolab.com?user=6638maggie-gitau&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<h2>Contribution Activity</h2>
+
+<img src="https://ghchart.rshah.org/7B2CFF/6638maggie-gitau" width="90%" alt="GitHub contribution graph"/>
 
 <br/><br/>
 
