@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CFF,50:C084FC,100:38BDF8&height=220&section=header&text=Hey,%20I'm%20Margaret&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Developer&descSize=20&descAlignY=57&animation=twinkling" width="100%" alt="Hey, I'm Margaret"/>
@@ -24,7 +25,8 @@
 
 <h2>📊 GitHub Analytics 📊</h2>
 
-<img width="42%" src="https://github-stats-extended.vercel.app/api?username=6638maggie-gitau&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=default" alt="GitHub stats"/>
+<img width="42%" src="https://github-stats-extended.vercel.app/api?username=6638maggie-gitau&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=default&include_all_commits=true&show=issues_authored,prs_authored" alt="GitHub stats"/>
+
 <img width="33%" src="https://github-stats-extended.vercel.app/api/top-langs?username=6638maggie-gitau&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
 <br/>
